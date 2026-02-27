@@ -1,6 +1,4 @@
-# ICTFaculty 2026 - ITES Olivetti Lecce
-
-## Step iniziali per configurare il codespace
+# Step iniziali per configurare il codespace
 1. creare un file chiamato `.gitignore`
 2. modificare il file aggiungendo
    ```
